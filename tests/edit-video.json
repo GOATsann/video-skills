@@ -1,0 +1,15 @@
+{
+  "skill": "edit-video",
+  "opens": [
+    "Here is the footage from my sister's wedding. Can you turn it into something nice, about five minutes?",
+    "make this good",
+    "I have two hours of my kids at the beach. I want a video for grandma.",
+    "Turn this webinar into a video for our course page.",
+    "Edit this podcast episode for me."
+  ],
+  "staysClosed": [
+    "What frame rate is this clip?",
+    "Rename the second timeline to Teaser.",
+    "Write a post caption for this video."
+  ]
+}

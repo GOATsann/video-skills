@@ -100,7 +100,8 @@ For a large edit, show the plan to the person before you build it. A plan is che
 5. **Text, captions and graphics.** When people talk and the video is for a phone feed, or the voices are hard to
    understand, captions are part of the edit, also if nobody asked. Correct the names and rare words you can work out from
    the pictures, the file names or the project, and list the ones you are not sure about. A doubtful word is a reason to
-   ask, not a reason to leave all captions out.
+   ask, not a reason to leave all captions out. Text never covers the key part of a shot. Read
+   [captions](references/captions.md) for the place, the timing and animated styles.
 6. **Cover**, if the video needs one. Use `covers`.
 
 The order matters. Captions, effects and graphics are placed on the timing, so a later cut breaks them.
@@ -188,6 +189,6 @@ Look at and listen to the real result. Every answer must be yes, or you say why 
 4. Can you name the job of each part?
 5. Are all the words clear and loud enough, with no word cut off? Do the captions, if there are any, say what is said,
    at the moment it is said, with names spelled right?
-6. Is there no accidental black frame, silence, flash, or text over a face?
+6. Is there no accidental black frame, silence, flash, or text over a face or another key part of the shot?
 7. Does it start in a real moment, and end on purpose after a complete one?
 8. Would the people in it be fine with how they are shown?

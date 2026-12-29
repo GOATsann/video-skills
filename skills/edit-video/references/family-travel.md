@@ -10,13 +10,14 @@ Real life, filmed by the people who lived it.
 ## Shape
 
 1. Find the thread: a goal, a question, a running joke, a day from morning to night.
-2. Start inside a moment. Show the place soon.
+2. Start inside a moment: a laugh, a shout, a question. The camera being set up is not one. Show the place soon.
 3. Mix the events with small things in between: waiting, food, hands, faces.
-4. End on a quiet or funny moment, not on the last file.
+4. End on a quiet or funny moment that is complete, not on the last file or on people who leave the room.
 
 ## What helps
 
-- Keep the voices, also the one behind the camera.
+- Keep the voices, also the one behind the camera. One camera across the room records them too quietly: raise them.
+- Several people who look down at a phone or a game are slow to watch. Show that once, then go to what they say and how they react.
 - Shaky or dark footage can stay when the moment is good. A pretty shot with nothing in it can go.
 - Let children and older people finish what they are saying or doing.
 - Places: one wide shot, then the details, then people in it.

@@ -63,6 +63,8 @@ Remove what does not help: false starts, waiting, a sentence said twice. Then st
 - Leave a small gap between sentences, and change its length. Equal gaps sound like a machine.
 - "Um" can stay when it is part of the person or the moment. Remove it when it gets in the way.
 - After the cut, the text must still say what the person meant.
+- When you are done, list the pauses that are left, with their lengths, from the finished sound. In a video that should be
+  tight, a pause of more than about a second needs a reason that you can name. Without one, shorten it.
 - In a full-length version, remove only faults: false starts, repeats, waiting, talk about the recording. List larger
   cuts you suggest and let the person decide.
 - In a shortened version, choosing lines is the job. Say which important things you left out.
@@ -98,7 +100,9 @@ for time that passes, black for an end or a break, a matching shape or movement 
 ## Avoid
 
 - A cut because the editor got bored after seeing the shot thirty times.
-- Slivers of a few frames, and empty frames between clips.
+- Slivers: a shot of less than about half a second between two cuts, also a wide picture that flashes up between two closer
+  ones. A quick shot on a beat is a choice. A text that nobody can read in that time is a mistake.
+- Empty frames between clips.
 - Using every good shot. The second best can weaken the best.
 
 ## Check

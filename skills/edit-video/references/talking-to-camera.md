@@ -10,7 +10,8 @@ A person explains, tells or shows something to the viewer.
 ## Shape
 
 1. Work from the words. Read the transcript, then listen, because tone is not in the text.
-2. Start on a sentence that works alone. Keep the set-up that people need to understand it.
+2. Start on a sentence that works alone, when the person already stands still and looks at the viewer. Keep the set-up
+   that people need to understand it.
 3. Keep the order of the thoughts, unless a stronger line belongs at the start.
 4. End after the last useful sentence.
 

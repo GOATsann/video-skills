@@ -75,12 +75,22 @@ Then write the plan as a short list. For each part: its job, the moments in it, 
 In under a minute, three to five scenes are often enough. Stay in each one until something has happened. If you have
 more than that, it must be a montage on purpose: one sound through all of it and a clear link from shot to shot.
 
+**Plan the sound with the pictures.** Say what the viewer hears from start to end: one voice, one place, one song. If you
+take pieces from different places in a video that has music in it (a film, a show, a stream, a party), the music breaks at
+each cut, and good pictures feel like changing channels. Short fades do not repair that. Choose one of these:
+
+- a few long pieces, cut where the music is quiet or changes anyway;
+- one long piece of music from the same video, for example from its end titles or a scene without talking, under
+  everything, with only a few complete lines on top;
+- one song that the person gave you.
+
 For a large edit, show the plan to the person before you build it. A plan is cheap to change.
 
 ### 4. Build in this order
 
 1. **Rough cut:** the moments in order, too long is fine.
-2. **Fine cut:** tighten, join and pace. Use `cutting`.
+2. **Fine cut:** tighten, join and pace. Always read `cutting` for this, and look at every cut: from what to what, are the
+   words complete, what happens to the sound.
 3. **Sound:** clear voices first, then music and effects. Then set the level of the whole video, because a recording
    from across a room is far too quiet. For the web, about -16 to -14 LUFS with peaks under -1 dBTP is a good start.
    If the noise comes up too much, raise the parts with speech and laughs, and say so.
@@ -119,6 +129,8 @@ what you find, then check that part again.
 - **Music:** measure the beats and the loud and quiet parts.
 
 Then tell the person what you measured, and that nobody has listened to it yet.
+
+**Fix what you find.** A fault that you can repair and only mention in the report is still a fault in the video.
 
 ### 6. Report
 

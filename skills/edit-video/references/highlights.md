@@ -13,6 +13,9 @@ The best moments of something long.
 2. For each: what is at stake, the approach, the moment, the reaction.
 3. Build up. Keep one of the best for the end. For a short video, a strong one also opens it.
 
+If the footage is a finished film or show, its music is already in it. Read "Footage that already has music in it" in
+`cutting` before you choose the pieces.
+
 ## What helps
 
 - Keep enough before the moment to follow it. Keep enough after it to enjoy it.

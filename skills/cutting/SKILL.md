@@ -28,7 +28,14 @@ Do one pass for each question. Mixing them makes you polish parts that you delet
 3. **Rhythm.** Go through the cut in order, in real time if you can. If you cannot, list each shot with its length and
    what is new in it: picture, words or sound. A long stretch with nothing new is slow: shorten it, or bring something
    new. A person, place or idea that arrives without set-up loses people: hold longer, or show what is missing.
-4. **Joins.** Look at and listen to each cut, with two seconds on both sides.
+4. **Joins.** Go through every cut, one after the other, with about two seconds on both sides. A few pictures of the whole
+   video do not show a cut. For each one, write down three things:
+   - **From what, to what:** what is in the last picture and in the first one after it? Why does the second follow the
+     first? The viewer must be able to feel the reason: the same action, an answer, a look, a clear new place.
+   - **Words:** is the sentence complete, and does the next voice start clean?
+   - **Sound under it:** does music or noise stop, jump or start in the middle?
+
+   If one of the three is wrong, move the cut, choose another shot or take the piece out.
 
 ## Where to cut
 
@@ -79,6 +86,17 @@ This makes conversations and scene changes smooth. When everything changes at th
 In speech and scenes, do not let the sound drop to nothing between two pieces by accident: put quiet sound of the same
 room under the gap. This does not apply under music, or when the silence is on purpose.
 
+## Footage that already has music in it
+
+A finished film, a stream, a party or a match often has music in its own sound. Each cut then breaks the song, and the
+result feels like changing channels, even when the pictures are good. So:
+
+- Let **one sound run through** many pictures: a longer piece of the original, or one song under everything.
+- Lay that sound first. Then put pictures on it, mostly without their own sound.
+- Bring in the original sound only for a few complete lines or strong noises, and lower the other sound under them.
+- Can the words not be taken without their music? Use the line with the music that belongs to it, long enough to feel like
+  a scene, and change at a quiet place.
+
 ## Jump cuts and B-roll
 
 - A jump cut (same picture, a piece missing) is a style in some videos and a mistake in others. Follow the kind of video.
@@ -104,6 +122,7 @@ for time that passes, black for an end or a break, a matching shape or movement 
   ones. A quick shot on a beat is a choice. A text that nobody can read in that time is a mistake.
 - Empty frames between clips.
 - Using every good shot. The second best can weaken the best.
+- Choosing the pieces from the transcript alone. Good lines from ten scenes, one after the other, do not make a scene.
 
 ## Check
 

@@ -15,9 +15,15 @@ A person explains, tells or shows something to the viewer.
 3. Keep the order of the thoughts, unless a stronger line belongs at the start.
 4. End after the last useful sentence.
 
+People often record a line until it works. "Keep what I say" means the message, not the slips: use the clean take of each
+line, and take out a wrong start, a word said twice, or a sentence that falls apart. The first sentence matters most. If
+it has a slip and there is no clean take, start with the next clean sentence, and tell the person what you left out.
+
 ## What helps
 
 - For speech and pauses, use `cutting`.
+- Captions, when it is for a phone feed, also if nobody asked. Correct names and rare words before you show it, and say
+  which words you were not sure about.
 - Cover a jump in the picture with something that helps: what the person talks about, another angle, or a clearly closer picture. Do not use the same trick each time.
 - Put the eyes in the upper part of the picture, with a little space above the head.
 

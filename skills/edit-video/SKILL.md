@@ -71,6 +71,10 @@ Then write the plan as a short list. For each part: its job, the moments in it, 
 - **It does not:** a tutorial follows the order of doing. A conversation and most events follow the order of time. A
   montage follows the song and a thread. Ask if each part has a reason to come where it is.
 
+**Fewer scenes, and whole ones.** Each new place, time or person costs the viewer a moment to understand where they are.
+In under a minute, three to five scenes are often enough. Stay in each one until something has happened. If you have
+more than that, it must be a montage on purpose: one sound through all of it and a clear link from shot to shot.
+
 For a large edit, show the plan to the person before you build it. A plan is cheap to change.
 
 ### 4. Build in this order

@@ -1,0 +1,15 @@
+{
+  "skill": "music-edit",
+  "opens": [
+    "Make a cool edit of these clips.",
+    "Cut this to the song.",
+    "The video doesn't fit the music.",
+    "Make a hype video from our match.",
+    "I want something that just looks sick, no message."
+  ],
+  "staysClosed": [
+    "Put quiet music under my voice.",
+    "Take out the silences, but keep it natural.",
+    "Make a thumbnail for this."
+  ]
+}

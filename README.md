@@ -18,6 +18,7 @@ Each skill is a folder in `skills/` with a `SKILL.md` file. The agent opens only
 | `story` (planned) | Choose the reaction the video should get: a laugh, suspense, surprise, trust, "now I understand", or something else. Then choose the moments, their order and their timing to build it. There is no fixed story shape. |
 | `cutting` | Decide where to cut, how long to hold a shot, and which pauses to keep. Hide cuts and join scenes. |
 | `openings` (planned) | Start the video so the right people keep watching, for a short, a long video or a film. |
+| `music-edit` | Cut to a song, and make edits that hold people by how they look and move. |
 | `sound` (planned) | Make voices clear. Balance music, effects and the sound of the room. |
 | `color` (planned) | Correct each shot, match the shots, then add one look. Keep skin natural. |
 | `captions` (planned) | Correct words, good line breaks, enough time to read, and a place that covers nothing. |

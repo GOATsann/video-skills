@@ -23,8 +23,10 @@ Keep `SKILL.md` short. Move details to `references/`, so the agent reads them on
 
 ## Rules
 
-- **It must be generic.** Test each rule on a wedding, a tutorial, a podcast and a social short. If it is wrong for one
-  of them, say when it applies or move it to the page for that kind of video.
+- **It must be generic.** Try each rule on videos that are very different from each other. A wedding, a tutorial, a
+  podcast and a social short are good examples, because they have different goals, lengths and viewers. They are
+  examples, not the full list. If a rule is wrong for one kind of video, say when it applies, or move it to the page for
+  that kind of video.
 - **No app commands.** Say "let the sound of the next shot start early", not which button does it.
 - **Give the reason.** An agent that knows why can handle a case the rule did not expect.
 - **Numbers are starting points.** Say so, and give a range. Give a source for claims about what viewers do. If there

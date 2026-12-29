@@ -15,7 +15,7 @@ Each skill is a folder in `skills/` with a `SKILL.md` file. The agent opens only
 |---|---|
 | `edit-video` | **Start here for any edit.** Learn what the video is for and who watches it, plan it, build it in the right order, and open the other skills when needed. |
 | `find-moments` | Watch all the footage. Find the best takes, reactions, sounds and lines, and note where they are. |
-| `story` | Choose what the video is about. Put the moments in an order that makes people care, and decide what to leave out. |
+| `story` | Choose the reaction the video should get: a laugh, suspense, surprise, trust, "now I understand", or something else. Then choose the moments, their order and their timing to build it. There is no fixed story shape. |
 | `cutting` | Decide where to cut, how long to hold a shot, and which pauses to keep. Hide cuts and join scenes. |
 | `openings` | Start the video so the right people keep watching, for a short, a long video or a film. |
 | `sound` | Make voices clear. Balance music, effects and the sound of the room. |

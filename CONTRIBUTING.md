@@ -42,3 +42,8 @@ Keep `SKILL.md` short. Move details to `references/`, so the agent reads them on
 - The result is better with the skill than without it, on at least three different kinds of video. The judge does not
   know which result used the skill.
 - A person has looked at the results and agrees.
+
+## Tests
+
+`tests/<skill>.json` holds normal requests: `opens` must open the skill, `staysClosed` must not.
+`node scripts/check.mjs` checks names, sizes and links. Run it before you open a pull request.

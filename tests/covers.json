@@ -1,0 +1,15 @@
+{
+  "skill": "covers",
+  "opens": [
+    "Make a thumbnail for this video.",
+    "I need covers for all six of my reels.",
+    "The cover looks ugly. Can you fix it?",
+    "Pick a good picture for my profile grid.",
+    "Make a poster for our short film."
+  ],
+  "staysClosed": [
+    "Add a title at the start of the video.",
+    "Take a screenshot of the timeline.",
+    "Make the first frame of the video more interesting."
+  ]
+}

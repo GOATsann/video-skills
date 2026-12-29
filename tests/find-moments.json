@@ -1,0 +1,15 @@
+{
+  "skill": "find-moments",
+  "opens": [
+    "Which take of the intro is best?",
+    "Find the funniest parts in this recording.",
+    "Where does she talk about the price?",
+    "What is in all this footage? I forgot.",
+    "I need B-roll for the part about the harbor."
+  ],
+  "staysClosed": [
+    "Export the video in 4K.",
+    "Make the title bigger.",
+    "Add a two second fade at the end."
+  ]
+}

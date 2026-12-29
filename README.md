@@ -5,7 +5,7 @@ Skills that teach an AI agent to edit any video well.
 They cover a family video, a wedding, a podcast, a long YouTube video, a product demo, or a short for social media.
 They work with any editing tool. They describe the craft: what to do, what good looks like, and how to check it.
 
-> **Status:** planned. The list below is the plan. No skill is written yet.
+> **Status:** early. `edit-video`, `find-moments`, `cutting` and `covers` are written. The others are planned.
 
 ## The skills
 

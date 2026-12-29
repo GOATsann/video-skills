@@ -1,6 +1,7 @@
 # Music montage
 
-Clips or photos led by a song.
+Clips or photos led by a song. This page is about the kind of video. For the work itself (map the song, place the hits,
+join the shots), use `music-edit`.
 
 ## The viewer
 

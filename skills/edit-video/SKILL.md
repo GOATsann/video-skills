@@ -60,6 +60,9 @@ Finish this sentence: *"At the end, the viewer should feel / understand / want t
 It can be a laugh, suspense, surprise, trust, longing, "now I can do this", or something else. The footage must be able
 to carry it. Do not promise suspense when nothing is at stake.
 
+"That looked cool, play it again" is a complete reaction too. A video that lives from its pictures and its music needs no
+message. Use `music-edit` for it.
+
 - **A short video** has room for one main reaction, and maybe a small one before it.
 - **A long video** needs one main reaction for the whole, and one for each part. Change them on purpose: a calm part makes
   the next funny part stronger. A part that does not help the main reaction gets shorter or goes.
@@ -88,7 +91,7 @@ For a large edit, show the plan to the person before you build it. A plan is che
 
 The order matters. Captions, effects and graphics are placed on the timing, so a later cut breaks them.
 
-When a song leads the pictures (a montage, many event films), choose the song and lay it down before the rough cut.
+When a song leads the pictures (a montage, many event films), choose the song and lay it down before the rough cut. Use `music-edit`.
 When words lead, cut the words first and the pictures to them.
 
 ### 5. Watch it as a new viewer

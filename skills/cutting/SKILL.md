@@ -122,6 +122,8 @@ for time that passes, black for an end or a break, a matching shape or movement 
   ones. A quick shot on a beat is a choice. A text that nobody can read in that time is a mistake.
 - Empty frames between clips.
 - Using every good shot. The second best can weaken the best.
+- Trust that the transcript shows every slip. It often leaves out a repeated sentence. Look for a word that is far too long
+  and for voice without words, and transcribe that stretch alone.
 - Choosing the pieces from the transcript alone. Good lines from ten scenes, one after the other, do not make a scene.
 
 ## Check

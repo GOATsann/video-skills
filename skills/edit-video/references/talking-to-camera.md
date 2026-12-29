@@ -15,6 +15,11 @@ A person explains, tells or shows something to the viewer.
 3. Keep the order of the thoughts, unless a stronger line belongs at the start.
 4. End after the last useful sentence.
 
+**A transcript hides slips.** Speech tools often write a sentence once when the person said it twice. So compare the words
+with the sound: a word that lasts longer than about a second, or voice where there are no words, usually means a repeat
+or a wrong start. Write down the words of that stretch alone, then choose the clean take. Do this first for the opening
+sentence.
+
 People often record a line until it works. "Keep what I say" means the message, not the slips: use the clean take of each
 line, and take out a wrong start, a word said twice, or a sentence that falls apart. The first sentence matters most. If
 it has a slip and there is no clean take, start with the next clean sentence, and tell the person what you left out.

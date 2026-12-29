@@ -97,7 +97,10 @@ For a large edit, show the plan to the person before you build it. A plan is che
    Do this in the edit itself, with the volume of the clips or the tracks, and measure again. A tip to the person to
    turn it up later is not enough.
 4. **Color:** correct each shot, then match the shots.
-5. **Text, captions and graphics.**
+5. **Text, captions and graphics.** When people talk and the video is for a phone feed, or the voices are hard to
+   understand, captions are part of the edit, also if nobody asked. Correct the names and rare words you can work out from
+   the pictures, the file names or the project, and list the ones you are not sure about. A doubtful word is a reason to
+   ask, not a reason to leave all captions out.
 6. **Cover**, if the video needs one. Use `covers`.
 
 The order matters. Captions, effects and graphics are placed on the timing, so a later cut breaks them.

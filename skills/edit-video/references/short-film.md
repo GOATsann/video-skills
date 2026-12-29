@@ -22,6 +22,17 @@ A made-up story with actors, or a documentary scene cut like one.
 - Silence and the sound of the room are part of the scene.
 - Match the color inside a scene before you add a look.
 
+## A trailer or highlight from a finished film
+
+This is another job: the scenes exist, and the music is already in the sound.
+
+- Choose one line of the story, for example "she wants him back, and he is afraid". Take three to five scenes that show it.
+  Leave the rest out, also when it looks great.
+- Give each scene time: who is there, what happens, how someone reacts.
+- Lay one piece of music under all of it first. Look for a long stretch without talking, often the end titles.
+- Put pictures without their own sound on that music, and bring in the film's sound for a few complete lines.
+- Many short pictures in a row can work as one block near the end, on the strongest part of the music.
+
 ## Avoid
 
 - Changing the order or meaning of the script without asking.

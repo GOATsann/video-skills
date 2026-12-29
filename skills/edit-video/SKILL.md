@@ -74,19 +74,37 @@ Then write the plan as a short list. For each part: its job, the moments in it, 
 - **It does not:** a tutorial follows the order of doing. A conversation and most events follow the order of time. A
   montage follows the song and a thread. Ask if each part has a reason to come where it is.
 
+**Fewer scenes, and whole ones.** Each new place, time or person costs the viewer a moment to understand where they are.
+In under a minute, three to five scenes are often enough. Stay in each one until something has happened. If you have
+more than that, it must be a montage on purpose: one sound through all of it and a clear link from shot to shot.
+
+**Plan the sound with the pictures.** Say what the viewer hears from start to end: one voice, one place, one song. If you
+take pieces from different places in a video that has music in it (a film, a show, a stream, a party), the music breaks at
+each cut, and good pictures feel like changing channels. Short fades do not repair that. Choose one of these:
+
+- a few long pieces, cut where the music is quiet or changes anyway;
+- one long piece of music from the same video, for example from its end titles or a scene without talking, under
+  everything, with only a few complete lines on top;
+- one song that the person gave you.
+
 For a large edit, show the plan to the person before you build it. A plan is cheap to change.
 
 ### 4. Build in this order
 
 1. **Rough cut:** the moments in order, too long is fine.
-2. **Fine cut:** tighten, join and pace. Use `cutting`.
+2. **Fine cut:** tighten, join and pace. Always read `cutting` for this, and look at every cut: from what to what, are the
+   words complete, what happens to the sound.
 3. **Sound:** clear voices first, then music and effects. Then set the level of the whole video, because a recording
    from across a room is far too quiet. For the web, about -16 to -14 LUFS with peaks under -1 dBTP is a good start.
    If the noise comes up too much, raise the parts with speech and laughs, and say so.
    Do this in the edit itself, with the volume of the clips or the tracks, and measure again. A tip to the person to
    turn it up later is not enough.
 4. **Color:** correct each shot, then match the shots.
-5. **Text, captions and graphics.**
+5. **Text, captions and graphics.** When people talk and the video is for a phone feed, or the voices are hard to
+   understand, captions are part of the edit, also if nobody asked. Correct the names and rare words you can work out from
+   the pictures, the file names or the project, and list the ones you are not sure about. A doubtful word is a reason to
+   ask, not a reason to leave all captions out. Text never covers the key part of a shot. Read
+   [captions](references/captions.md) for the place, the timing and animated styles.
 6. **Cover**, if the video needs one. Use `covers`.
 
 The order matters. Captions, effects and graphics are placed on the timing, so a later cut breaks them.
@@ -118,6 +136,8 @@ what you find, then check that part again.
 - **Music:** measure the beats and the loud and quiet parts.
 
 Then tell the person what you measured, and that nobody has listened to it yet.
+
+**Fix what you find.** A fault that you can repair and only mention in the report is still a fault in the video.
 
 ### 6. Report
 
@@ -172,6 +192,6 @@ Look at and listen to the real result. Every answer must be yes, or you say why 
 4. Can you name the job of each part?
 5. Are all the words clear and loud enough, with no word cut off? Do the captions, if there are any, say what is said,
    at the moment it is said, with names spelled right?
-6. Is there no accidental black frame, silence, flash, or text over a face?
+6. Is there no accidental black frame, silence, flash, or text over a face or another key part of the shot?
 7. Does it start in a real moment, and end on purpose after a complete one?
 8. Would the people in it be fine with how they are shown?

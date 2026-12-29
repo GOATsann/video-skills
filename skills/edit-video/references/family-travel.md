@@ -22,6 +22,8 @@ Real life, filmed by the people who lived it.
 - Let children and older people finish what they are saying or doing.
 - Places: one wide shot, then the details, then people in it.
 
+- Captions for voices that are hard to understand. They also make people stay for the jokes.
+
 ## Avoid
 
 - Turning it into an advertisement for a perfect life.

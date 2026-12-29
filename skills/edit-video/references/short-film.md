@@ -4,7 +4,7 @@ A made-up story with actors, or a documentary scene cut like one.
 
 ## The viewer
 
-- They want to forget that they watch a film.
+- They want to forget that they are watching a film.
 - They read faces and wait for what happens next.
 
 ## Shape

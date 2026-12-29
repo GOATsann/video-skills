@@ -17,7 +17,8 @@ A skill gives advice. It never overrules the person.
 4. **Method.** The steps, in order.
 5. **What good looks like.** Patterns, with the reason for each one.
 6. **Avoid.** Common mistakes.
-7. **Check.** Questions with a yes or no answer. The agent looks at or listens to the real result to answer them.
+7. **Check.** Questions with a yes or no answer. The agent looks at or listens to the real result to answer them. Many
+   agents cannot hear or feel time pass: say what to measure instead, and never ask how something felt.
 
 Keep `SKILL.md` short. Move details to `references/`, so the agent reads them only when it needs them.
 

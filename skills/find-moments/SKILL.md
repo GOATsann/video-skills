@@ -13,7 +13,8 @@ a choice between good things and not a search.
 ## Look first
 
 - What is the video for, and which reaction should it get? That decides what "good" means.
-- What is there: how many files, how long, which cameras, which have sound, which are the same event from two sides?
+- What is there: how many files, how long, which cameras, which have sound, which show the same moment from
+  two cameras?
 - Did the person name moments, people or lines that must be in it? Find these first.
 
 ## Method
@@ -21,9 +22,12 @@ a choice between good things and not a search.
 Go from wide to close, as a person does. Do not study every frame of an hour, and do not judge an hour by six frames.
 
 1. **Listen, or read the transcript.** Mark lines that are clear, funny, honest or surprising, and lines that explain
-   something. Mark where people laugh, stop talking, or talk at the same time.
-2. **Look wide.** Go through every file in evenly spaced small frames. Note what happens where, and where the picture
-   changes: new place, new person, new action.
+   something. Mark where people laugh, stop talking, or talk at the same time. A transcript does not show laughs. If
+   you cannot hear, look for loud peaks and for gaps between the words, and check the picture there. If there is no speech, start with step 2.
+2. **Look wide.** Go through every file in small frames, close enough together that nothing important can fall between
+   them: every few seconds for action, further apart for a picture that does not move. Note what happens where, and
+   where the picture changes. Where it does not change, let the sound guide you: look closer where it gets loud, where
+   it stops, and where the transcript has a gap.
 3. **Look closer** at each promising place, and at every place where the sound and the picture disagree, for example a
    joke with a serious face. Find the exact start, peak and end.
 4. **Look at the quiet parts.** The best reactions often come just before a take starts, just after it ends, or while
@@ -53,6 +57,7 @@ One row per moment, with times from the source file:
 
 - **Use** is `must`, `maybe` or `no`. Keep the `no` rows for things that the person may ask about.
 - Leave some space around each moment, a second or more, if the footage has it. The cut needs it later.
+- If two cameras show the same moment, write one row and name both files.
 - Write what you saw and heard. Mark a guess as a guess.
 
 ## Avoid
@@ -69,4 +74,3 @@ One row per moment, with times from the source file:
 2. Does each part of the plan have at least one `must` moment? If not, tell the person what is missing.
 3. Did you check each `must` moment close up, with its exact times?
 4. Do you have pictures for the joins: places, details, reactions?
-5. Is there a moment in the list that surprised you? If not, look at the quiet parts again.

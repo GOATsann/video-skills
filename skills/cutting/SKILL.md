@@ -8,11 +8,11 @@ description: Decide where to cut, how long to hold a shot, which pauses to keep 
 ## Goal
 
 The viewer always gets the next thing at the moment they want it, or a little later on purpose. When cutting works,
-nobody sees it.
+people follow the video and do not think about the cuts, unless the cut is the point: a joke, a beat, a style.
 
 ## Look first
 
-- What should the viewer feel in this part? Tension can need long shots. Joy can need short ones.
+- What should the viewer feel in this part? Tension can need shots that last longer. Joy can need short ones.
 - What leads here: words, action or music? Cut to that.
 - How long are the shots now? Fast is not the same as good. If all shots are already short, the problem is probably the
   order, or a missing pause.
@@ -23,10 +23,11 @@ nobody sees it.
 Do one pass for each question. Mixing them makes you polish parts that you delete later.
 
 1. **Structure.** Are the right moments there, in the right order? Take out whole parts first.
-2. **Length.** Start each shot as late as possible and leave as early as possible, without losing the meaning or the
-   feeling.
-3. **Rhythm.** Watch without stopping. Mark where you get bored and where you get lost. Bored: shorten, or bring something
-   new. Lost: hold longer, or show what is missing.
+2. **Length.** Give each shot the time it needs and no more. When the video informs or entertains, that is usually
+   later in and earlier out than feels natural. In an event or mood film, let a movement, a look or a hug finish.
+3. **Rhythm.** Go through the cut in order, in real time if you can. If you cannot, list each shot with its length and
+   what is new in it: picture, words or sound. A long stretch with nothing new is slow: shorten it, or bring something
+   new. A person, place or idea that arrives without set-up loses people: hold longer, or show what is missing.
 4. **Joins.** Look at and listen to each cut, with two seconds on both sides.
 
 ## Where to cut
@@ -40,7 +41,8 @@ the smooth picture. A small jump in a true moment is fine.
 - **On movement:** cut while something moves (a hand, a turn, a door) and continue the movement in the next shot.
 - **On a look:** a person looks, then show what they see.
 - **Between thoughts:** after a complete thought. Never in a word, and not on the breath that starts the next line.
-- **To a different picture:** another angle or clearly another size. Two nearly equal pictures look like a mistake.
+- **To a different picture:** another angle or clearly another size. Two shots that look almost the same feel like a
+  mistake, except in a screen recording.
 
 ## How long to hold
 
@@ -61,27 +63,32 @@ Remove what does not help: false starts, waiting, a sentence said twice. Then st
 - Leave a small gap between sentences, and change its length. Equal gaps sound like a machine.
 - "Um" can stay when it is part of the person or the moment. Remove it when it gets in the way.
 - After the cut, the text must still say what the person meant.
-- Do not cut a complete line that has meaning, unless the person asked for a shorter video or agrees.
+- In a full-length version, remove only faults: false starts, repeats, waiting, talk about the recording. List larger
+  cuts you suggest and let the person decide.
+- In a shortened version, choosing lines is the job. Say which important things you left out.
 
 ## Sound and picture need not change together
 
 - **Sound first:** the voice or the place of the next shot starts a moment before its picture. It pulls the viewer on.
 - **Picture first:** the old voice goes on over the new picture. Good for a listener's face, or to show what is told.
 
-This makes talks and scene changes smooth. When everything changes at the same instant, each cut can feel like a step.
-Never let the sound fall to nothing between two pieces: put quiet sound of the same room under the gap.
+This makes conversations and scene changes smooth. When everything changes at the same instant, each cut can feel like a step.
+
+In speech and scenes, do not let the sound drop to nothing between two pieces by accident: put quiet sound of the same
+room under the gap. This does not apply under music, or when the silence is on purpose.
 
 ## Jump cuts and B-roll
 
 - A jump cut (same picture, a piece missing) is a style in some videos and a mistake in others. Follow the kind of video.
-- To hide one: show what is being talked about, a listener, another angle, or a clearly closer picture. Change the method.
-- B-roll shows something that the words cannot. Bring it at the word it belongs to, and leave before it is empty.
+- To hide one: show what is being talked about, a listener, another angle, or a clearly closer picture. Do not
+  hide every one the same way.
+- B-roll shows something that the words cannot. Bring it at the word it belongs to, and leave when it has made its point.
 - Go back to the face when the feeling is in the face.
 
 ## Transitions
 
-A plain cut is normal. Use something else only when it says something: a slow mix for time that passes, black for an end
-or a break, a matching shape or movement for a link between two things. Choose one or two for a video and stay with them.
+A plain cut is normal. Use something else only when it says something: a slow fade from one picture into the next
+for time that passes, black for an end or a break, a matching shape or movement for a link between two things. Choose one or two for a video and stay with them.
 
 ## Speed
 
@@ -90,19 +97,19 @@ or a break, a matching shape or movement for a link between two things. Choose o
 
 ## Avoid
 
-- Cutting on a clock.
 - A cut because the editor got bored after seeing the shot thirty times.
-- Removing all silence.
 - Slivers of a few frames, and empty frames between clips.
 - Using every good shot. The second best can weaken the best.
 
 ## Check
 
-Watch the real result, not only the numbers.
+Check the real result, not only the numbers. If you cannot hear, do not answer a sound question from memory: make a
+new transcript of the result and compare the words, and look at the loudness and the sound wave at each cut. Then say
+that nobody has listened to it yet.
 
 1. With the sound only: is every word whole, does speech sound natural, and are there no clicks or holes?
 2. With the picture only: can you follow what happens and where people are?
 3. Can you give a reason for each cut in the most important minute?
 4. Did the best moment keep the time before and after it?
-5. Is there a place where you wanted to skip, or to go back? Fix that place.
+5. Is there no stretch where nothing new arrives, and no place where something arrives without set-up?
 6. Are there no flashes, black frames or near-identical neighbors?

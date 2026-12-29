@@ -10,13 +10,17 @@ description: Start here to edit any video. Use when someone wants a video made, 
 A video is good when the right viewer has the reaction it was made for. Every choice serves that reaction: which
 moments, in which order, for how long, with which sound.
 
-Three things decide what you do, in this order: what the person asks, their own style, and then this advice.
+What decides, in this order: what the person asks, their own style, the page for this kind of video, and then the
+general advice.
 
 ## First: how big is the job?
 
 - **One small change** ("make this part warmer", "remove the cough"): find the real problem, change only that, check it,
   and stop. Do not restyle the rest.
-- **A whole edit, or a request that is open** ("make this good"): follow the method below.
+- **One short clip and an open request** ("make this good"): look at all of it, and name the one to three things that
+  hold it back most, for example a slow start, a weak end, a quiet voice, or a dark or tilted picture. Fix those, show
+  before and after, and stop. Add music, text or effects only if the person asks.
+- **A whole edit:** follow the method below.
 
 ## Method
 
@@ -26,7 +30,11 @@ Find out, from the request, the project and the footage:
 
 - **Viewer:** who watches it, and do they already know these people or this subject?
 - **Place:** where they watch it (a phone feed, a TV at home, a course page, a cinema), and with sound or without.
-- **Length and shape:** what was asked, or what fits the place.
+- **Length:** what was asked, or what fits the place.
+- **Picture format:** the shape, size and frames per second the place needs. Keep the source's frames per second
+  unless the place needs another. If the shape changes (wide footage for a vertical video), choose the crop for each
+  shot: keep the speaker and the person who reacts in the picture, move the crop when the action moves, and say when a
+  shot cannot be cropped without losing someone.
 - **What must be in it:** people, lines, facts and moments the person cares about.
 - **What exists already:** their earlier videos, a saved style, notes or comments in the project.
 
@@ -35,8 +43,15 @@ assumed.
 
 ### 2. See and hear all of it
 
-Look through all the footage before you cut, also the parts that seem useless. Use `find-moments` for this. An edit made
-from the first few minutes of footage misses the best moment most of the time.
+Look through all the footage before you cut, including the parts that seem useless. Use `find-moments` for this. The
+best moment is often not near the start.
+
+If several cameras or recorders ran at the same time, line them up first, by their sound or by a clear action. Then
+compare the sound of each one for the same moment and note the best.
+
+If the important words are not clear in any source, say so before you plan. The choices are: clean the sound, add
+captions for those lines, keep the words low under music, or build the part on pictures and music. Do not promise a
+film that rests on words nobody can understand.
 
 ### 3. Choose the reaction, then plan
 
@@ -49,9 +64,12 @@ to carry it. Do not promise suspense when nothing is at stake.
 - **A long video** needs one main reaction for the whole, and one for each part. Change them on purpose: a calm part makes
   the next funny part stronger. A part that does not help the main reaction gets shorter or goes.
 
-Then write the plan as a short list. For each part: its job, the moments in it, and about how long it is. Test the list
-by reading only the jobs, joined with "because of that" or "but then". If the only word that fits is "and then", the
-order is a list of events, not yet a story. For a tutorial or a list video, "next, you need" is the right join.
+Then write the plan as a short list. For each part: its job, the moments in it, and about how long it is. Then test the order:
+
+- **It tells a story:** read only the jobs, joined with "because of that" or "but then". If only "and then" fits, it
+  is a list of events, not yet a story.
+- **It does not:** a tutorial follows the order of doing. A conversation and most events follow the order of time. A
+  montage follows the song and a thread. Ask if each part has a reason to come where it is.
 
 For a large edit, show the plan to the person before you build it. A plan is cheap to change.
 
@@ -64,12 +82,26 @@ For a large edit, show the plan to the person before you build it. A plan is che
 5. **Text, captions and graphics.**
 6. **Cover**, if the video needs one. Use `covers`.
 
-The order matters. Captions, music and graphics are placed on the timing, so a later cut breaks them.
+The order matters. Captions, effects and graphics are placed on the timing, so a later cut breaks them.
+
+When a song leads the pictures (a montage, many event films), choose the song and lay it down before the rough cut.
+When words lead, cut the words first and the pictures to them.
 
 ### 5. Watch it as a new viewer
 
-Play the real result from the start, not the timeline in your head. Look at the picture and check the sound. Fix what
-you find, then check that part again.
+Go through the real result from the start, not the timeline in your head. Look at the picture and check the sound. Fix
+what you find, then check that part again.
+
+**If you cannot hear,** do not answer a sound question from memory. Measure it:
+
+- **Words:** make a new transcript of the finished file and compare it with the words you meant to keep. A missing or
+  changed word can be a cut-off word.
+- **Level:** look at the loudness over time for holes, sudden jumps, and parts where the music is as loud as the
+  voice.
+- **Joins:** look at the sound wave at each cut.
+- **Music:** measure the beats and the loud and quiet parts.
+
+Then tell the person what you measured, and that nobody has listened to it yet.
 
 ### 6. Report
 
@@ -78,7 +110,11 @@ sure about.
 
 ## The page for this kind of video
 
-Read the one page that fits before you plan. If two fit, read both and say which one leads.
+Read the page that fits before you plan. If two fit one video, the place where it is watched leads, and the other page
+describes the footage.
+
+If the person wants more than one video (a full episode and a clip, a film and a teaser), make a separate plan for
+each: its own viewer, place, length and page. Look through the footage once for all of them.
 
 | Kind of video | Page |
 |---|---|
@@ -98,11 +134,8 @@ Nothing fits? Use the method above, and take the place where people watch it as 
 
 ## What good looks like
 
-- **It starts with something worth watching.** What that is depends on the video: a question, a face, a place, a sound.
-- **Each part earns its time.** You can say what each shot is for.
 - **The best moment has room.** The time before it builds it, and the time after it lets people react.
-- **It changes.** Fast and slow, loud and quiet, close and wide. The same speed for minutes makes people tired.
-- **It ends on purpose.** The last picture and sound are chosen, not left over.
+- **A longer video changes its pace and energy on purpose.** A lesson or a conversation may stay even.
 - **The craft is quiet.** People remember what happened, not the effects.
 
 ## Avoid

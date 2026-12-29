@@ -16,15 +16,12 @@ A person explains, tells or shows something to the viewer.
 
 ## What helps
 
-- Remove false starts, repeated lines and waiting time. Keep breaths, small laughs and pauses for thought.
-- Do not remove a whole line that has meaning without asking.
-- Cover a jump in the picture with something that helps: what the person talks about, another angle, or a small change
-  of size. Do not use the same trick each time.
+- For speech and pauses, use `cutting`.
+- Cover a jump in the picture with something that helps: what the person talks about, another angle, or a clearly closer picture. Do not use the same trick each time.
 - Put the eyes in the upper part of the picture, with a little space above the head.
 
 ## Avoid
 
-- Equal gaps between all sentences. It sounds like a machine.
 - A zoom on every sentence.
 - Pictures that only repeat a word ("money" shows money) and add nothing.
 

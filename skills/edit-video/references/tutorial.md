@@ -15,18 +15,23 @@ A video that teaches people to do or understand something.
 4. Show the usual mistake at the place where it happens.
 5. Show the result again, then the next useful thing.
 
+Build this from what was recorded. The result can often be taken from the end and shown first. If a part is missing
+(what people need, the usual mistake), tell the person. Do not make it up.
+
 ## What helps
 
 - Cut the waiting, not the steps. When you jump over time, say or show how long it took.
 - Stay on the hands or the control until a person can find it and read it. Get closer when it is small.
 - Text names the step. It does not cover the work.
 - Keep music low or leave it out.
+- In a screen recording, cut where the screen is still or changes completely, and check that the pointer does not
+  jump. Before and after such a cut, the pictures may look almost the same. That is fine here.
 
 ## Avoid
 
 - Going faster than a beginner can follow.
 - Leaving out a small click that "everyone knows".
-- Private data on the screen: names, mail, keys, addresses.
+- Private data on the screen: names, email, keys, addresses.
 
 ## Check
 

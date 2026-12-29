@@ -12,7 +12,7 @@ A video of several minutes or more that people choose by its title and cover.
 1. **Opening:** show or say what the title promised, early. Then what is at stake, or what they will get.
 2. **Parts:** three or more, each with its own question and its own reaction. End a part with something that opens the next.
 3. **Big moment:** late, but announced early enough that people wait for it.
-4. **End:** the answer, then stop. A long goodbye tells people to leave.
+4. **End:** stop soon after the answer.
 
 ## What helps
 

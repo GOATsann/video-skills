@@ -7,8 +7,12 @@ description: Make a cover or thumbnail that people want to open. Use when someon
 
 ## Goal
 
-A stranger sees the cover small, for about a second, between many others. In that second they see one subject, get one
-idea, and want to know more. The video then keeps that promise.
+A cover tells the right person, at the size they see it, what this video is, and makes them want to open it. The video
+then keeps that promise.
+
+- **Strangers in a feed** give it about a second. They need one subject and one idea.
+- **People who already chose it** (a family, students, a festival audience) need a clear and fitting picture, and
+  often the plain name: the couple and the date, the lesson number and subject, the film's title.
 
 ## Look first
 
@@ -27,8 +31,8 @@ them side by side in small size. Then open the best ones in full size.
 
 Choose one subject:
 
-- **A face,** when a person carries the video. Look for a strong, real expression: joy, shock, doubt, effort. Eyes can be
-  seen, or the pose says it all, for example a head thrown back in laughter.
+- **A face,** when a person carries the video. Look for a strong, real expression: joy, shock, doubt, effort. You can see the
+  eyes, or the pose says it all, for example a head thrown back in laughter.
 - **The result or the thing,** when people come for that: the finished cake, the car, the view. Whole, sharp, easy to name.
 - **The moment,** when the action is the story: just before or at the peak, not after it.
 
@@ -41,24 +45,25 @@ If the video has no good frame, say so. A photo that the person has, or a new on
 
 Some covers are stronger without words: a film, a trip, a strong picture. When you use words:
 
-- Two to six words. Use the way the person talks.
-- Say something: a claim, a question, a number, a problem. "I lost at my own game" makes people curious. "My new game"
-  only names a subject.
-- Do not repeat the title of the video next to it.
+- For a feed, two to six words. Use the way the person talks.
+- For strangers, say something: a claim, a question, a number, a problem. "The cake fell" makes people curious.
+  "Baking day" only names a subject. For people who already chose it, the name is enough.
+- Where the title is shown next to the cover, do not repeat it. Where the cover stands alone (a poster, a file on a
+  TV), it carries the title.
 - The video must keep the promise.
 
 ### 3. Lay it out
 
 - **One thing is the biggest.** The eye must know where to go first, then second. There is no third.
-- **Get closer than feels normal.** A person cut at the chest reads better in small size than a whole room.
+- **Get closer than feels normal.** A person cropped at the chest reads better in small size than a whole room.
 - **Put words in empty space:** sky, wall, the side the person looks at. If there is no empty space, choose another frame or
   move the picture. Never put words on a face, on the product or on the action.
-- **Make words large.** One heavy, simple typeface, in one to three lines. Break the lines where a person would pause.
+- **Make words large.** One typeface that fits the video and the person's style, heavy enough to read at
+  small size, in one to three lines. Break the lines where a person would pause.
 - **Make them stand out** from the picture: light on dark or dark on light, with an outline, a soft shadow or a plain area.
-- **Give one part a second color** if one word carries the idea. Only one.
 - **Add a second picture** only if it explains the first one, for example the thing that the person reacts to. Give it a
   clean edge, make it clearly smaller, and keep it off the subject.
-- **Keep the edges free.** Places cut the edges or put their own labels there.
+- **Keep the edges free.** Apps and sites crop the edges or put their own labels there.
 
 ### 4. Treat the picture honestly
 
@@ -75,20 +80,19 @@ the second picture). Look at them together. They must look like a family, not li
 
 - The first frame of the video, because it was easy.
 - Small text at the bottom while half of the picture is empty.
-- Heavy dark fades, glows, circles around things, and arrows that point at nothing.
+- Decoration that points at nothing or hides the subject.
 - More than one message.
 - A fake shocked face or a result that the video does not show.
 
 ## Check
 
-Look at the finished file, not at the layout. View it in full size, and again very small: about 130 pixels wide for a
-vertical cover and 170 for a wide one. Every answer must be yes.
+Look at the finished file, not at the layout. View it in full size, and again very small: about 120 to 180 pixels wide, as a start. Every answer must be yes.
 
 1. Small: can you read every word and see the subject?
 2. Do you see the subject first and the words second?
-3. Is the face or the thing sharp, free, and in its true color?
-4. After the place cuts the edges and adds its labels, is everything important still there?
-5. Can a stranger say what the video is about, or what they want to find out?
+3. Is the face or the thing sharp, not covered, and in its true color?
+4. After the app or site crops the edges and adds its labels, is everything important still there?
+5. Can the person it is for say what the video is, or what they want to find out?
 6. Does the video keep this promise?
 7. Next to the person's other covers: does it belong, and is it different enough?
 

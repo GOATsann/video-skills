@@ -17,8 +17,8 @@ Real life, filmed by the people who lived it.
 ## What helps
 
 - Keep the voices, also the one behind the camera.
-- Shaky or dark footage can stay when the moment is good. Good looks alone are not a reason to stay.
-- Let children and older people finish.
+- Shaky or dark footage can stay when the moment is good. A pretty shot with nothing in it can go.
+- Let children and older people finish what they are saying or doing.
 - Places: one wide shot, then the details, then people in it.
 
 ## Avoid

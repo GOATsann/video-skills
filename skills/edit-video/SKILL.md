@@ -80,6 +80,8 @@ For a large edit, show the plan to the person before you build it. A plan is che
 3. **Sound:** clear voices first, then music and effects. Then set the level of the whole video, because a recording
    from across a room is far too quiet. For the web, about -16 to -14 LUFS with peaks under -1 dBTP is a good start.
    If the noise comes up too much, raise the parts with speech and laughs, and say so.
+   Do this in the edit itself, with the volume of the clips or the tracks, and measure again. A tip to the person to
+   turn it up later is not enough.
 4. **Color:** correct each shot, then match the shots.
 5. **Text, captions and graphics.**
 6. **Cover**, if the video needs one. Use `covers`.

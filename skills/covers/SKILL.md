@@ -27,7 +27,9 @@ then keeps that promise.
 ### 1. Find the picture
 
 Look through all the footage, not only the start. Collect at least six candidates from different places, and compare
-them side by side in small size. Then open the best ones in full size.
+them side by side in small size. Then open the best ones in full size, and zoom in on each face: are the eyes open and
+sharp, and is no hand in front of it? A frame can look fine when small and still be soft. People move most when they
+start or stop a recording, so look for a sharper frame in the middle.
 
 Choose one subject:
 

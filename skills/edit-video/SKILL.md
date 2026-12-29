@@ -77,7 +77,11 @@ For a large edit, show the plan to the person before you build it. A plan is che
 
 1. **Rough cut:** the moments in order, too long is fine.
 2. **Fine cut:** tighten, join and pace. Use `cutting`.
-3. **Sound:** clear voices first, then music and effects.
+3. **Sound:** clear voices first, then music and effects. Then set the level of the whole video, because a recording
+   from across a room is far too quiet. For the web, about -16 to -14 LUFS with peaks under -1 dBTP is a good start.
+   If the noise comes up too much, raise the parts with speech and laughs, and say so.
+   Do this in the edit itself, with the volume of the clips or the tracks, and measure again. A tip to the person to
+   turn it up later is not enough.
 4. **Color:** correct each shot, then match the shots.
 5. **Text, captions and graphics.**
 6. **Cover**, if the video needs one. Use `covers`.
@@ -92,12 +96,21 @@ When words lead, cut the words first and the pictures to them.
 Go through the real result from the start, not the timeline in your head. Look at the picture and check the sound. Fix
 what you find, then check that part again.
 
+**Look at the start and the end on their own.** They are the weakest places in most edits.
+
+- **The first three seconds,** several frames for each second. Is something already happening that this viewer cares
+  about? Someone who sets up the camera, walks to their place, covers the lens or waits is not a start. Go to the
+  first real moment. Keep a set-up only when it is the joke, and only once.
+- **The last three seconds,** with the words. Is the last sentence or laugh complete, and is the last picture one worth
+  ending on? A fade does not repair a sentence that stops in the middle. End earlier, after a complete line or
+  reaction, also when the video becomes a few seconds shorter than asked.
+
 **If you cannot hear,** do not answer a sound question from memory. Measure it:
 
 - **Words:** make a new transcript of the finished file and compare it with the words you meant to keep. A missing or
   changed word can be a cut-off word.
-- **Level:** look at the loudness over time for holes, sudden jumps, and parts where the music is as loud as the
-  voice.
+- **Level:** measure the loudness and the peak of the whole file. Then look at the loudness over time for holes, sudden
+  jumps, and parts where the music is as loud as the voice.
 - **Joins:** look at the sound wave at each cut.
 - **Music:** measure the beats and the loud and quiet parts.
 
@@ -154,7 +167,8 @@ Look at and listen to the real result. Every answer must be yes, or you say why 
 2. Is everything the person asked for in it?
 3. Does the start make this viewer want to continue?
 4. Can you name the job of each part?
-5. Are all the words clear, with no word cut off?
+5. Are all the words clear and loud enough, with no word cut off? Do the captions, if there are any, say what is said,
+   at the moment it is said, with names spelled right?
 6. Is there no accidental black frame, silence, flash, or text over a face?
-7. Does it end on purpose?
+7. Does it start in a real moment, and end on purpose after a complete one?
 8. Would the people in it be fine with how they are shown?
